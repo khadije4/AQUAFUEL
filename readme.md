@@ -52,7 +52,7 @@
 ### 1. Clonage et Lancement
 ```bash
 # Télécharger le projet
-git clone [url-du-projet]
+git clone https://github.com/khadije4/AQUAFUEL.git
 cd aquafuel-360-pro
 
 # Ouvrir le fichier HTML directement dans un navigateur
